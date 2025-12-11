@@ -89,7 +89,7 @@ export const useStore = create<AppState>()(
             id: 'current-user',
             email: state.onboardingData.email,
             name: state.onboardingData.profile.name || 'Novo Usuário',
-            avatar: state.onboardingData.profile.avatar || 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150',
+            avatar: state.onboardingData.profile.avatar || 'https://scontent.flad1-1.fna.fbcdn.net/v/t39.30808-6/467740097_2031126700639847_5316753035362348453_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeEjYV2aZsXExrB1xUyGDtAmm737wtjp16ibvfvC2OnXqCzV0imvbsxrpxFxHCSD7N3DFbqadVk130KI9stZwhaa&_nc_ohc=KJa4CggWybwQ7kNvwG4QrYj&_nc_oc=Adnic8-iyScMA-mjbeQgXuxmjxQtqTrwAHAUF5VxTcPQ47GZP0eCrfHdXhrRhNroKC0&_nc_zt=23&_nc_ht=scontent.flad1-1.fna&_nc_gid=A1HwJrfCAQDCue_vtVeYZw&oh=00_Afk1cSb0YL57ekJPGDn9Ee9vPLU2XcwagbNQWP8FL4i8sQ&oe=6938C595',
             profession: state.onboardingData.profile.profession || 'Profissional',
             bio: state.onboardingData.profile.bio || '',
             location: state.onboardingData.profile.location || 'Angola',

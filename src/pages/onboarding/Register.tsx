@@ -44,7 +44,7 @@ const Register = () => {
       setOnboardingStep(2);
       toast({
         title: 'Conta criada!',
-        description: 'Bem-vindo ao Espelharmos'
+        description: 'Bem-vindo ao Expelliarmos'
       });
       navigate('/onboarding/trial');
     }
@@ -69,7 +69,7 @@ const Register = () => {
             <div className="w-12 h-12 rounded-2xl gradient-bg flex items-center justify-center">
               <Sparkles className="w-6 h-6 text-white" />
             </div>
-            <h1 className="text-3xl font-bold gradient-text">Espelharmos</h1>
+            <h1 className="text-3xl font-bold gradient-text">Expelliarmos</h1>
           </div>
           <p className="text-muted-foreground">
             A rede profissional que conecta Angola

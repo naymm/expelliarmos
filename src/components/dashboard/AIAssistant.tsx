@@ -24,7 +24,7 @@ const AIAssistant = () => {
     {
       id: '1',
       role: 'assistant',
-      content: 'Olá! 👋 Sou o assistente IA do Espelharmos. Como posso ajudar você hoje?'
+      content: 'Olá! 👋 Sou o assistente IA do Expelliarmos. Como posso ajudar você hoje?'
     }
   ]);
 
@@ -46,7 +46,7 @@ const AIAssistant = () => {
         'Baseado no seu perfil, recomendo conectar com Ana Silva - ela tem 92% de compatibilidade com seus interesses!',
         'Vi que você tem interesse em empreendedorismo. O grupo "Startups Angola" pode ser perfeito para você!',
         'Posso ajudar você a encontrar colaboradores para seus projetos. Qual área você está buscando?',
-        'O Espelharmos tem 4 pilares principais: Empreendedorismo, Arte, Educação e Criatividade. Em qual você se encaixa mais?'
+        'O Expelliarmos tem 4 pilares principais: Empreendedorismo, Arte, Educação e Criatividade. Em qual você se encaixa mais?'
       ];
 
       const aiMessage: Message = {

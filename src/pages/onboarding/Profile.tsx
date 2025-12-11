@@ -62,7 +62,7 @@ const Profile = () => {
     completeOnboarding();
     toast({
       title: 'Perfil criado!',
-      description: 'Bem-vindo ao Espelharmos'
+      description: 'Bem-vindo ao Expelliarmos'
     });
     navigate('/dashboard');
   };
@@ -151,7 +151,7 @@ const Profile = () => {
                       )}
                     </div>
                     <button
-                      onClick={() => handleInputChange('avatar', 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150')}
+                      onClick={() => handleInputChange('avatar', 'https://scontent.flad1-1.fna.fbcdn.net/v/t39.30808-6/467740097_2031126700639847_5316753035362348453_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeEjYV2aZsXExrB1xUyGDtAmm737wtjp16ibvfvC2OnXqCzV0imvbsxrpxFxHCSD7N3DFbqadVk130KI9stZwhaa&_nc_ohc=KJa4CggWybwQ7kNvwG4QrYj&_nc_oc=Adnic8-iyScMA-mjbeQgXuxmjxQtqTrwAHAUF5VxTcPQ47GZP0eCrfHdXhrRhNroKC0&_nc_zt=23&_nc_ht=scontent.flad1-1.fna&_nc_gid=A1HwJrfCAQDCue_vtVeYZw&oh=00_Afk1cSb0YL57ekJPGDn9Ee9vPLU2XcwagbNQWP8FL4i8sQ&oe=6938C595')}
                       className="absolute bottom-0 right-0 w-8 h-8 rounded-full gradient-bg text-white flex items-center justify-center hover:scale-110 transition-transform"
                     >
                       <Camera className="w-4 h-4" />
@@ -290,7 +290,7 @@ const Profile = () => {
               >
                 <h2 className="text-2xl font-bold text-center mb-2">Seus Objetivos</h2>
                 <p className="text-muted-foreground text-center mb-6">
-                  O que você busca no Espelharmos?
+                  O que você busca no Expelliarmos?
                 </p>
                 
                 <div className="space-y-3">
